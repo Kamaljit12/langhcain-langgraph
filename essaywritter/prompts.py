@@ -1,3 +1,4 @@
+from langchain_core.messages import SystemMessage
 
 # system prompt
 generate_prompt = SystemMessage(

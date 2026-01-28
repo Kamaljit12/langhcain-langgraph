@@ -6,3 +6,4 @@ langchain_groq
 ddgs
 duckduckgo-search
 sentence-transformers
+ollama

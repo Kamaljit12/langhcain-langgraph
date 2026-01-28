@@ -1,3 +1,13 @@
+from typing import Annotated, List, TypedDict
+from langchain_core.messages import HumanMessage, AIMessage, BaseMessage
+from langgraph.graph.message import add_messages
+from prompts import generate_prompt, reflection_prompt
+from langchain_groq import ChatGroq
+from config import Config
+
+
+model = ChatGroq(model="llama-3.1-8b-instant", api_key=Config.GROQ_API_KEY)
+
 
 # 1. Define the State (Crucial for the graph to work)
 class State(TypedDict):
